@@ -1,7 +1,3 @@
-> [!IMPORTANT]
-> **转载与版权说明**：本文完整转载自 **CMLiussss（杨幂的脚）** 的《[🚀 Edgetunnel2.0 全新版本，🎯 就是这么简单！✨ 就是这么方便！](https://blog.cmliussss.com/p/edt2/)》。原文及图片版权归原作者所有，依据 **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)** 协议作非商业转载。转载请继续保留作者署名、原文链接，并以相同方式共享。
-
----
 <h1>🚀 Edgetunnel2.0 全新版本，就是这么简单！ 就是这么方便！</h1><p>全新版本完全升级，集百家之所长，力求打造最强大的 Edgetunnel 解决方案！<br/><img alt="demo" src="https://raw.githubusercontent.com/Baidaofu/edgetunnel/main/wiki-assets/edt2/demo.png"/></p>
 <p><strong>Demo面板预览：<a href="https://edt-pages.github.io/admin">Edgetunnel2.0 WebUI</a></strong></p>
 <details>

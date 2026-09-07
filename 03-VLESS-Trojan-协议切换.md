@@ -1,7 +1,4 @@
-> [!IMPORTANT]
-> 本页转载自 **CMLiussss（杨幂的脚）** 的《[🚀 Edgetunnel2.0 全新版本](https://blog.cmliussss.com/p/edt2/)》，依据 **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)** 协议作非商业转载。
-
-← [[🔀 自助优选订阅|02-自助优选订阅]] · [[📚 教程目录|Edgetunnel2.0-全新版本]] · [[🔔 设置 Telegram Bot 通知|04-Telegram-Bot-通知]] →
+← [[🔀 自助优选订阅|02-自助优选订阅]] · [[📚 教程目录|00-Edgetunnel2.0-全新版本]] · [[🔔 设置 Telegram Bot 通知|04-Telegram-Bot-通知]] →
 
 ---
 
@@ -19,7 +16,7 @@
 
 ---
 
-← [[🔀 自助优选订阅|02-自助优选订阅]] · [[📚 教程目录|Edgetunnel2.0-全新版本]] · [[🔔 设置 Telegram Bot 通知|04-Telegram-Bot-通知]] →
+← [[🔀 自助优选订阅|02-自助优选订阅]] · [[📚 教程目录|00-Edgetunnel2.0-全新版本]] · [[🔔 设置 Telegram Bot 通知|04-Telegram-Bot-通知]] →
 
 ---
 

@@ -1,7 +1,4 @@
-> [!IMPORTANT]
-> 本页转载自 **CMLiussss（杨幂的脚）** 的《[🚀 Edgetunnel2.0 全新版本](https://blog.cmliussss.com/p/edt2/)》，依据 **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)** 协议作非商业转载。
-
-← [[🧪 VLESS/Trojan 协议切换|03-VLESS-Trojan-协议切换]] · [[📚 教程目录|Edgetunnel2.0-全新版本]] · [[📊 设置 Workers/Pages 可用请求数统计|05-Workers-Pages-请求数统计]] →
+← [[🧪 VLESS/Trojan 协议切换|03-VLESS-Trojan-协议切换]] · [[📚 教程目录|00-Edgetunnel2.0-全新版本]] · [[📊 设置 Workers/Pages 可用请求数统计|05-Workers-Pages-请求数统计]] →
 
 ---
 
@@ -41,7 +38,7 @@
 
 ---
 
-← [[🧪 VLESS/Trojan 协议切换|03-VLESS-Trojan-协议切换]] · [[📚 教程目录|Edgetunnel2.0-全新版本]] · [[📊 设置 Workers/Pages 可用请求数统计|05-Workers-Pages-请求数统计]] →
+← [[🧪 VLESS/Trojan 协议切换|03-VLESS-Trojan-协议切换]] · [[📚 教程目录|00-Edgetunnel2.0-全新版本]] · [[📊 设置 Workers/Pages 可用请求数统计|05-Workers-Pages-请求数统计]] →
 
 ---
 
